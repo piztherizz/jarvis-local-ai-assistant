@@ -1,4 +1,5 @@
 @echo off
+rem Copyright (c) 2026 piztherizz. All rights reserved. The file LICENSE says what is allowed.
 rem Starts everything JARVIS needs: the local AI (Ollama), then JARVIS itself.
 rem All paths are relative or found automatically, so the folder can be moved.
 setlocal

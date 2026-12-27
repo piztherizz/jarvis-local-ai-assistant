@@ -1,8 +1,8 @@
 <div align="center">
 
-# J.A.R.V.I.S
+# J.A.R.V.I.S – Local AI Assistant for Windows
 
-**A private, local AI assistant for Windows, with voice, live information and a film-style interface.**
+**A private desktop AI assistant with offline voice input, live information and a film-style interface.**
 
 Python 3.11 · Windows 10 and 11 · Local AI with Ollama · No API keys
 
@@ -88,6 +88,18 @@ opening a program, are handled directly by Python. Everything else goes to the l
 | `jarvis/voice.py` | Speaking and listening |
 | `jarvis/video.py` | Videos with VLC |
 
+## Questions
+
+**Does it work offline?** Yes, after the set-up. AI chat, voice, files, videos and commands work
+without internet. Only weather, news, Wikipedia and web search need a connection.
+
+**Does it cost anything?** No. There is no subscription and no API key.
+
+**Do I need a graphics card?** No. The model also runs on the processor, only slower.
+
+**Can I use another model?** Yes. Download it with `ollama pull`, and change `MODEL` in
+`jarvis/assistant.py`. JARVIS was tested only with `qwen2.5:3b`.
+
 ## Privacy and safety
 
 - Conversations and notes stay on your computer, in the folder `data`.
@@ -119,6 +131,7 @@ This is an independent student project. It is not connected with or approved by 
 
 Copyright © 2026 [piztherizz](https://github.com/piztherizz). All rights reserved.
 
-You may download and run JARVIS for personal, educational and non-commercial use. Publishing,
-redistributing or selling it, or presenting it as your own work, needs written permission. See
+You are welcome to download JARVIS, use it, and do non-commercial research with it. When you publish
+something about it, please name the author: **Cite this repository** on this page gives you the text.
+Redistributing or selling JARVIS, or presenting it as your own work, needs written permission. See
 [LICENSE](LICENSE) for the full terms.

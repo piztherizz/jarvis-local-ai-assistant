@@ -1,3 +1,5 @@
+# Copyright (c) 2026 piztherizz. All rights reserved. The file LICENSE says what is allowed.
+
 """
 J.A.R.V.I.S - A Hybrid Personal AI Assistant with Voice and Text Interaction
 ============================================================================

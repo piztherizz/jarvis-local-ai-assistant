@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use JARVIS in research or teaching, please cite it as below."
+title: "J.A.R.V.I.S - Local AI Assistant for Windows"
+abstract: "A local-first desktop AI assistant for Windows with offline voice input, live information and computer control. The AI model runs on the user's own computer with Ollama."
+type: software
+authors:
+  - name: "piztherizz"
+repository-code: "https://github.com/piztherizz/jarvis-local-ai-assistant"
+license-url: "https://github.com/piztherizz/jarvis-local-ai-assistant/blob/main/LICENSE"
+date-released: "2026-12-28"
+keywords:
+  - local AI
+  - voice assistant
+  - Ollama
+  - Windows
+  - Python
