@@ -7,3 +7,7 @@ libraries/
 # Made by Python
 __pycache__/
 *.pyc
+
+# Only on the computer of the developer
+/usb/
+/JARVIS_REPORT.md

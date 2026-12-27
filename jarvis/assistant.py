@@ -54,7 +54,7 @@ DATA_FOLDER = PROJECT_FOLDER / "data"
 MODEL = "qwen2.5:3b"
 # Same as "localhost", but Windows tries IPv6 first for that name, which adds
 # about 2 seconds to every request because Ollama listens on IPv4.
-# The USB version starts its own Ollama on another port, so it can run next to a normal one.
+# JARVIS_OLLAMA_PORT is only needed when Ollama runs on another port than the usual one.
 OLLAMA_PORT = os.environ.get("JARVIS_OLLAMA_PORT", "")
 OLLAMA_URL = f"http://127.0.0.1:{OLLAMA_PORT if OLLAMA_PORT.isdigit() else 11434}"
 CONNECT_TIMEOUT = 6                # seconds to reach Ollama
