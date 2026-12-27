@@ -4,10 +4,7 @@
 
 **A private, local AI assistant for Windows, with voice, live information and a film-style interface.**
 
-![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6)
-![Local AI with Ollama](https://img.shields.io/badge/Local%20AI-Ollama-black?logo=ollama)
-![No API keys](https://img.shields.io/badge/API%20keys-none-2ea44f)
+Python 3.11 · Windows 10 and 11 · Local AI with Ollama · No API keys
 
 [Features](#features) · [Quick start](#quick-start) · [Examples](#examples) · [How it works](#how-it-works) · [Privacy](#privacy-and-safety)
 
