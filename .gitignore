@@ -1,0 +1,9 @@
+# Private: the conversation, the notes and the to-do list
+data/
+
+# Too large, and made by others. README.md explains how to get them.
+libraries/
+
+# Made by Python
+__pycache__/
+*.pyc

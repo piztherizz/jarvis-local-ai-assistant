@@ -1,0 +1,19 @@
+{
+    // Hidden in the file list. To show them again, change true to false.
+    "files.exclude": {
+        "**/__pycache__": true,
+        "libraries": true
+    },
+
+    // Always use Python 3.11 from the Conda environment "jarvis".
+    "python.defaultInterpreterPath": "${env:USERPROFILE}\\miniconda3\\envs\\jarvis\\python.exe",
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+
+    // New terminals: PowerShell understands commands that begin with "&", and the word
+    // "python" means Python 3.11 here.
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "terminal.integrated.env.windows": {
+        "PATH": "${env:USERPROFILE}\\miniconda3\\envs\\jarvis;${env:USERPROFILE}\\miniconda3\\envs\\jarvis\\Library\\bin;${env:PATH}"
+    }
+}

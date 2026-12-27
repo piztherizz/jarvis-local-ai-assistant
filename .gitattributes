@@ -1,0 +1,3 @@
+# Windows programs need Windows line endings in these files.
+*.bat text eol=crlf
+usb/README_USB.txt text eol=crlf
