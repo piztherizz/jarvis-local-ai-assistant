@@ -3,6 +3,7 @@ data/
 
 # Too large, and made by others. README.md explains how to get them.
 libraries/
+.venv/
 
 # Made by Python
 __pycache__/

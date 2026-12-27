@@ -1,4 +1,4 @@
-# Packages for Python 3.11. README.md explains where to install them.
+# Packages for Python 3.11. setup.bat installs them.
 requests==2.34.2
 vosk==0.3.45
 sounddevice==0.5.6

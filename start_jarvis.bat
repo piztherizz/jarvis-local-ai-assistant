@@ -5,14 +5,15 @@ rem All paths are relative or found automatically, so the folder can be moved.
 setlocal
 cd /d "%~dp0"
 
-rem 1. Find Python: first the "jarvis" Conda environment, then any Python 3.11.
+rem 1. Find Python: the one made by setup.bat, the "jarvis" Conda environment, or another.
 set "PYTHON=python.exe"
 for %%F in (miniconda3 anaconda3) do (
     if exist "%USERPROFILE%\%%F\envs\jarvis\python.exe" set "PYTHON=%USERPROFILE%\%%F\envs\jarvis\python.exe"
 )
+if exist "%~dp0.venv\Scripts\python.exe" set "PYTHON=%~dp0.venv\Scripts\python.exe"
 "%PYTHON%" -c "import sys, requests, tkinter; sys.exit(sys.version_info[:2] != (3, 11))" >nul 2>&1
 if errorlevel 1 (
-    echo Python 3.11 with the "requests" package was not found.
+    echo JARVIS is not installed completely. Please start setup.bat first.
     goto problem
 )
 

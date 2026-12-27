@@ -29,32 +29,40 @@ recognised offline too. The internet is used only for things that need it, such 
 
 ## Quick start
 
-You need Windows 10 or 11 (64-bit) and [Miniconda](https://www.anaconda.com/download).
+You need Windows 10 or 11 (64-bit), about 8 GB of free space (mostly for Ollama and the model),
+and these two free programs:
 
-**1. Install [Ollama](https://ollama.com/download), then get the AI model (about 2 GB):**
+- [Python 3.11](https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe) (64-bit)
+- [Ollama](https://ollama.com/download)
 
-```
-ollama pull qwen2.5:3b
-```
+**1. Download JARVIS:** press **Code → Download ZIP** on this page and unpack it, or use `git clone`.
 
-**2. Download JARVIS:** press **Code → Download ZIP** on this page and unpack it, or use `git clone`.
+**2. Double-click `setup.bat`** once. It installs the Python packages, the speech recognition and the
+AI model (about 2 GB). If Python or Ollama is missing, it opens the official download for you.
 
-**3. Install the Python packages.** Open the *Anaconda Prompt* in the JARVIS folder:
+**3. Double-click `start_jarvis.bat`** to start JARVIS.
+
+To play videos, also install [VLC media player](https://www.videolan.org) (64-bit).
+
+Windows may warn about files from the internet. Both `.bat` files are short, and you can read them
+with a text editor first. Python packages go only into the JARVIS folder.
+
+<details>
+<summary>Install by hand, with Conda</summary>
 
 ```
 conda create -n jarvis python=3.11
 conda activate jarvis
 pip install requests==2.34.2
 pip install --target libraries/packages -r requirements.txt
+ollama pull qwen2.5:3b
+python main.py
 ```
 
-**4. Start it:** double-click `start_jarvis.bat`, or type `python main.py`.
+For voice input, download `vosk-model-small-en-us-0.15` from the
+[Vosk models page](https://alphacephei.com/vosk/models), and unpack it into `libraries/models`.
 
-Optional:
-
-- **Voice input:** download `vosk-model-small-en-us-0.15` from the
-  [Vosk models page](https://alphacephei.com/vosk/models), and unpack it into `libraries/models`.
-- **Videos:** install [VLC media player](https://www.videolan.org) (64-bit).
+</details>
 
 A graphics card is not required, but it makes the AI replies much faster.
 
@@ -78,7 +86,8 @@ opening a program, are handled directly by Python. Everything else goes to the l
 
 | File | Purpose |
 |---|---|
-| `main.py` | Starts JARVIS |
+| `setup.bat`, `jarvis/setup.py` | Install everything JARVIS needs |
+| `start_jarvis.bat`, `main.py` | Start JARVIS |
 | `jarvis/interface.py` | The window, made with Tkinter |
 | `jarvis/assistant.py` | AI chat, history, notes, and one function for every command |
 | `jarvis/commands.py` | Turns sentences into commands |
