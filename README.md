@@ -114,3 +114,11 @@ Built with [Ollama](https://ollama.com), [Qwen2.5](https://ollama.com/library/qw
 publishers named with each headline. These belong to their owners and have their own licences.
 
 This is an independent student project. It is not connected with or approved by Marvel or Disney.
+
+## Copyright and license
+
+Copyright © 2026 [piztherizz](https://github.com/piztherizz). All rights reserved.
+
+You may download and run JARVIS for personal, educational and non-commercial use. Publishing,
+redistributing or selling it, or presenting it as your own work, needs written permission. See
+[LICENSE](LICENSE) for the full terms.

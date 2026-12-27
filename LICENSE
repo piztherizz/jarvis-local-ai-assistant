@@ -1,0 +1,36 @@
+J.A.R.V.I.S - Copyright and License
+
+Copyright (c) 2026 piztherizz (https://github.com/piztherizz)
+All rights reserved.
+
+This project, including its source code, interface design, documentation and images
+("the Work"), belongs to the copyright holder named above.
+
+You may, free of charge:
+
+  1. view the source code;
+  2. download the Work and run it, unchanged or changed, for your own personal,
+     educational and non-commercial use.
+
+Without written permission from the copyright holder, you may not:
+
+  1. publish, share or redistribute the Work or a changed version of it, in whole or
+     in part;
+  2. sell the Work, or use it in a commercial product or service;
+  3. present the Work or parts of it as your own, for example as a university project,
+     in a portfolio or in a job application;
+  4. remove or change this notice. It must stay in every copy.
+
+These permissions end automatically if you break these terms. Rights that you have by
+law, or under the GitHub Terms of Service (such as viewing and forking the repository
+on GitHub), are not affected.
+
+Software, models and services made by others, such as Ollama, Qwen2.5, Vosk, VLC and the
+Python packages, are not part of the Work. They belong to their owners and have their own
+licenses.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO THE
+EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM OR DAMAGE
+ARISING FROM THE WORK OR ITS USE.
+
+To ask for permission, open an issue at the repository of the Work on GitHub.
